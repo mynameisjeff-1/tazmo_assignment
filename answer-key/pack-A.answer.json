@@ -1,0 +1,66 @@
+{
+  "pack": "A",
+  "applicant": {
+    "name": "Faisal Mehmood",
+    "cnic": "35202-4417852-3",
+    "cnic_expiry": "2031-01-05",
+    "business_name": "Mehmood Auto Parts",
+    "business_address": "Shop 14, Main Market, Gulberg III, Lahore"
+  },
+  "declared_avg_monthly_revenue_pkr": 1150000,
+  "metrics": {
+    "months_covered": 6,
+    "months_list": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "gross_inflow_total_pkr": 7306500,
+    "avg_monthly_gross_inflow_pkr": 1217750,
+    "organic_inflow_total_pkr": 7219500,
+    "avg_monthly_organic_inflow_pkr": 1203250,
+    "monthly_organic_inflow_pkr": {
+      "2026-06": 1243500,
+      "2026-07": 1238500,
+      "2026-08": 1252000,
+      "2026-09": 1239000,
+      "2026-10": 1189000,
+      "2026-11": 1057500
+    },
+    "avg_monthly_net_cash_flow_pkr": 345000,
+    "inflow_volatility_cv": 0.057,
+    "returned_items_count": 1,
+    "top_customer": "Shah Motors",
+    "top_customer_concentration": 0.33
+  },
+  "invoices": [
+    {
+      "no": "MAP-1031",
+      "total_pkr": 301000,
+      "lines_sum_ok": true
+    },
+    {
+      "no": "MAP-1047",
+      "total_pkr": 186000,
+      "lines_sum_ok": true
+    }
+  ],
+  "checks": {
+    "identity_match": "PASS",
+    "business_name_match": "PASS",
+    "address_match": "PASS",
+    "declared_vs_actual_revenue": "PASS (within 25%)",
+    "cnic_valid_at_application": "PASS",
+    "statement_completeness": "PASS (6 of 6 months)"
+  },
+  "expected_flags": [
+    {
+      "severity": "LOW",
+      "title": "1 returned cheque in Sep 2026"
+    }
+  ],
+  "expected_triage": "READY_FOR_REVIEW"
+}

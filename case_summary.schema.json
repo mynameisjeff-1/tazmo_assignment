@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trazmo.com/schemas/case_summary.v1.json",
+  "title": "Trazmo Case Summary v1",
+  "description": "Output of GET /cases/{id}. You may ADD fields. Do not remove or rename required ones.",
+  "type": "object",
+  "required": ["case_id", "generated_at", "documents", "applicant", "business", "metrics", "checks", "flags", "open_questions", "triage"],
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["doc"],
+      "properties": {
+        "doc": { "type": "string", "description": "File name inside the case pack" },
+        "page": { "type": ["integer", "null"], "minimum": 1 },
+        "row": { "type": ["integer", "null"], "description": "Row number for CSV sources" },
+        "snippet": { "type": ["string", "null"], "description": "Exact text the value was read from" }
+      }
+    },
+    "field": {
+      "type": "object",
+      "required": ["value", "confidence", "evidence"],
+      "properties": {
+        "value": {},
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } },
+        "needs_review": { "type": "boolean", "default": false }
+      }
+    },
+    "money": { "type": ["number", "null"], "description": "PKR, plain number, no formatting" }
+  },
+  "properties": {
+    "case_id": { "type": "string" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "documents": {
+      "type": "array",
+      "description": "Every file in the pack and what your system thinks it is",
+      "items": {
+        "type": "object",
+        "required": ["doc", "detected_type", "status"],
+        "properties": {
+          "doc": { "type": "string" },
+          "detected_type": { "enum": ["application", "bank_statement", "invoice", "cnic", "utility_bill", "business_registration", "facility_letter", "other"] },
+          "status": { "enum": ["PARSED", "PARTIAL", "FAILED"] },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "applicant": {
+      "type": "object",
+      "required": ["name", "cnic"],
+      "properties": {
+        "name": { "$ref": "#/$defs/field" },
+        "cnic": { "$ref": "#/$defs/field" },
+        "cnic_expiry": { "$ref": "#/$defs/field" },
+        "date_of_birth": { "$ref": "#/$defs/field" }
+      }
+    },
+    "business": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "$ref": "#/$defs/field" },
+        "address": { "$ref": "#/$defs/field" },
+        "registration_no": { "$ref": "#/$defs/field" },
+        "declared_avg_monthly_revenue_pkr": { "$ref": "#/$defs/field" }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "required": ["months_covered", "avg_monthly_inflow_pkr", "avg_monthly_net_cash_flow_pkr", "inflow_volatility_cv", "returned_items_count", "top_customer_concentration"],
+      "properties": {
+        "statement_period": { "type": "object", "properties": { "from": { "type": "string", "format": "date" }, "to": { "type": "string", "format": "date" } } },
+        "months_covered": { "type": "integer" },
+        "avg_monthly_inflow_pkr": { "$ref": "#/$defs/money" },
+        "inflow_definition": { "type": "string", "description": "In plain words: what you counted as inflow and what you excluded" },
+        "monthly_inflow_pkr": { "type": "object", "additionalProperties": { "type": "number" }, "description": "Keyed YYYY-MM" },
+        "avg_monthly_net_cash_flow_pkr": { "$ref": "#/$defs/money" },
+        "inflow_volatility_cv": { "type": ["number", "null"], "description": "Population std dev of monthly inflow / mean" },
+        "returned_items_count": { "type": "integer" },
+        "top_customer": { "type": ["string", "null"] },
+        "top_customer_concentration": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "status", "detail"],
+        "properties": {
+          "name": { "type": "string", "examples": ["identity_match", "business_name_match", "address_match", "declared_vs_actual_revenue", "cnic_valid_at_application", "statement_completeness"] },
+          "status": { "enum": ["PASS", "SOFT_MATCH", "FAIL", "UNABLE_TO_CHECK"] },
+          "detail": { "type": "string" },
+          "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } }
+        }
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["severity", "title", "detail", "evidence"],
+        "properties": {
+          "severity": { "enum": ["HIGH", "MEDIUM", "LOW"] },
+          "title": { "type": "string" },
+          "detail": { "type": "string" },
+          "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } }
+        }
+      }
+    },
+    "open_questions": { "type": "array", "items": { "type": "string" }, "description": "Questions the analyst should put to the applicant" },
+    "triage": {
+      "type": "object",
+      "required": ["outcome", "reason"],
+      "properties": {
+        "outcome": { "enum": ["READY_FOR_REVIEW", "NEEDS_DOCUMENTS", "ESCALATE"] },
+        "reason": { "type": "string" }
+      }
+    },
+    "run": {
+      "type": "object",
+      "description": "Optional: how this summary was produced",
+      "properties": {
+        "latency_ms": { "type": "integer" },
+        "cost_usd": { "type": "number" },
+        "models": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "applicant": {
+    "full_name": "Usman Tariq",
+    "cnic": "33100-6620417-5",
+    "dob": "1988-09-21",
+    "mobile": "+92 300 0000002"
+  },
+  "business": {
+    "name": "Usman Textile Traders",
+    "type": "Sole proprietorship",
+    "sector": "Textile wholesale",
+    "address": "Shop 7, Kapra Market, Faisalabad",
+    "years_in_operation": 6
+  },
+  "financing_request": {
+    "product": "Murabaha working capital",
+    "amount_pkr": 5000000,
+    "tenor_months": 12,
+    "purpose": "Stock purchase for wedding season"
+  },
+  "declared": {
+    "avg_monthly_revenue_pkr": 2400000,
+    "existing_financing": "None"
+  },
+  "bank_statements_period": "Jun 2026 to Nov 2026 (6 months)",
+  "application_date": "2026-12-01",
+  "_note": "SYNTHETIC TEST DATA - NOT A REAL DOCUMENT"
+}

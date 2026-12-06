@@ -1,0 +1,27 @@
+{
+  "applicant": {
+    "full_name": "Ayesha Siddiqui",
+    "cnic": "42201-8830194-6",
+    "dob": "1990-04-03",
+    "mobile": "+92 300 0000003"
+  },
+  "business": {
+    "name": "Siddiqui Pharma Distributors",
+    "type": "Sole proprietorship",
+    "sector": "Pharmaceutical distribution",
+    "address": "Plot 22, Sector 7-A, Korangi Industrial Area, Karachi",
+    "years_in_operation": 5
+  },
+  "financing_request": {
+    "product": "Ijarah / Murabaha (lender to decide)",
+    "amount_pkr": 6000000,
+    "tenor_months": 18,
+    "purpose": "Delivery vehicles and stock"
+  },
+  "declared": {
+    "avg_monthly_revenue_pkr": 1700000,
+    "existing_financing": "See attached facility letter"
+  },
+  "application_date": "2026-12-01",
+  "_note": "SYNTHETIC TEST DATA - NOT A REAL DOCUMENT"
+}

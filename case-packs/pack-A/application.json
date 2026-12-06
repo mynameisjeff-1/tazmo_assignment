@@ -1,0 +1,27 @@
+{
+  "applicant": {
+    "full_name": "Faisal Mehmood",
+    "cnic": "35202-4417852-3",
+    "dob": "1984-03-12",
+    "mobile": "+92 300 0000001"
+  },
+  "business": {
+    "name": "Mehmood Auto Parts",
+    "type": "Sole proprietorship",
+    "sector": "Auto parts retail",
+    "address": "Shop 14, Main Market, Gulberg III, Lahore",
+    "years_in_operation": 9
+  },
+  "financing_request": {
+    "product": "Murabaha working capital",
+    "amount_pkr": 2500000,
+    "tenor_months": 12,
+    "purpose": "Inventory purchase"
+  },
+  "declared": {
+    "avg_monthly_revenue_pkr": 1150000,
+    "existing_financing": "None"
+  },
+  "application_date": "2026-12-01",
+  "_note": "SYNTHETIC TEST DATA - NOT A REAL DOCUMENT"
+}
