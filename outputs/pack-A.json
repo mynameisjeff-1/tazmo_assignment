@@ -1,0 +1,2772 @@
+{
+  "case_id": "pack-A",
+  "generated_at": "2026-12-06T14:03:19+00:00",
+  "documents": [
+    {
+      "doc": "application.json",
+      "detected_type": "application",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 1,
+      "pages": null,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "bank_statement.csv",
+      "detected_type": "bank_statement",
+      "status": "PARSED",
+      "notes": "119 transactions; account 0412-7780031-01; title 'FAISAL MEHMOOD'",
+      "type_confidence": 0.99,
+      "pages": null,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "business_registration.pdf",
+      "detected_type": "business_registration",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "cnic_front.jpg",
+      "detected_type": "cnic",
+      "status": "PARSED",
+      "notes": "local OCR, mean word confidence 0.95",
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [
+        1
+      ],
+      "page_status": null
+    },
+    {
+      "doc": "invoice_MAP-1031.pdf",
+      "detected_type": "invoice",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "invoice_MAP-1047.pdf",
+      "detected_type": "invoice",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "utility_bill.pdf",
+      "detected_type": "utility_bill",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [],
+      "page_status": null
+    }
+  ],
+  "applicant": {
+    "name": {
+      "value": "Faisal Mehmood",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Name: Faisal Mehmood"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 3,
+          "snippet": "\"full_name\": \"Faisal Mehmood\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Proprietor Faisal Mehmood"
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic",
+      "agreement": {
+        "application": "PASS",
+        "registration": "PASS"
+      }
+    },
+    "cnic": {
+      "value": "35202-4417852-3",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "35202-4417852-3"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 4,
+          "snippet": "\"cnic\": \"35202-4417852-3\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "CNIC 35202-4417852-3"
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic",
+      "agreement": {
+        "application": "PASS",
+        "registration": "PASS"
+      }
+    },
+    "cnic_expiry": {
+      "value": "2031-01-05",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Issue Date of Expiry 05.01.2021 05.01.2031"
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic"
+    },
+    "date_of_birth": {
+      "value": "1984-03-12",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Birth 12.03.1984"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 5,
+          "snippet": "\"dob\": \"1984-03-12\","
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic",
+      "agreement": {
+        "application": "PASS"
+      }
+    },
+    "father_name": {
+      "value": "Mehmood Ahmad",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Father Name: Mehmood Ahmad"
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic"
+    }
+  },
+  "business": {
+    "name": {
+      "value": "Mehmood Auto Parts",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Business name Mehmood Auto Parts"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 9,
+          "snippet": "\"name\": \"Mehmood Auto Parts\","
+        },
+        {
+          "doc": "invoice_MAP-1031.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Mehmood Auto Parts"
+        },
+        {
+          "doc": "invoice_MAP-1047.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Mehmood Auto Parts"
+        }
+      ],
+      "needs_review": false,
+      "source": "registration",
+      "agreement": {
+        "application": "PASS",
+        "invoice": "PASS"
+      }
+    },
+    "address": {
+      "value": "Shop 14, Main Market, Gulberg III, Lahore",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 12,
+          "snippet": "\"address\": \"Shop 14, Main Market, Gulberg III, Lahore\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Address Shop 14, Main Market, Gulberg III, Lahore"
+        },
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Premises Shop 14, Main Market, Gulberg III, Lahore"
+        }
+      ],
+      "needs_review": false,
+      "source": "application",
+      "agreement": {
+        "registration": "PASS",
+        "utility_bill": "PASS"
+      }
+    },
+    "registration_no": {
+      "value": "RF-LHR-2017-08812",
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Registration no RF-LHR-2017-08812"
+        }
+      ],
+      "needs_review": false,
+      "source": "registration"
+    },
+    "declared_avg_monthly_revenue_pkr": {
+      "value": 1150000,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 22,
+          "snippet": "\"avg_monthly_revenue_pkr\": 1150000,"
+        }
+      ],
+      "needs_review": false,
+      "source": "application"
+    },
+    "type": {
+      "value": "Sole proprietorship",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 10,
+          "snippet": "\"type\": \"Sole proprietorship\","
+        }
+      ],
+      "needs_review": false,
+      "source": "application"
+    },
+    "years_in_operation": {
+      "value": 9,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 13,
+          "snippet": "\"years_in_operation\": 9"
+        }
+      ],
+      "needs_review": false,
+      "source": "application"
+    }
+  },
+  "financing_request": {
+    "product": "Murabaha working capital",
+    "requested_amount": 2500000,
+    "tenor_months": 12
+  },
+  "metrics": {
+    "statement_period": {
+      "from": "2026-06-01",
+      "to": "2026-11-30"
+    },
+    "accounts": [
+      {
+        "account_no": "0412-7780031-01",
+        "transactions": 119,
+        "files": [
+          "bank_statement.csv"
+        ],
+        "analysed": true
+      }
+    ],
+    "months_covered": 6,
+    "months_list": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "partial_months": [],
+    "missing_months": [],
+    "expected_months": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "avg_monthly_inflow_pkr": 1203250,
+    "inflow_definition": "Inflow = every credit on the statement EXCEPT: deposits of cheques later returned unpaid; transfers from the applicant's own accounts; funds sent back to the same counterparty within 7 days at >=90% of the amount (round trips); loan/finance disbursements; reversals/refunds. Averages and volatility use only complete calendar months (fully inside a statement period, no unreadable pages, balance reconciles). Net cash flow = (all credits - all debits) in those months / number of months. Volatility = population std dev of monthly inflow / mean. Concentration = largest named payer's share of inflow (walk-in/counter/cash deposits are kept in the total but cannot be a 'customer'). Rows present in two overlapping statement files are counted once.",
+    "monthly_inflow_pkr": {
+      "2026-06": 1243500,
+      "2026-07": 1238500,
+      "2026-08": 1252000,
+      "2026-09": 1239000,
+      "2026-10": 1189000,
+      "2026-11": 1057500
+    },
+    "monthly_inflow_all_months_pkr": {
+      "2026-06": 1243500,
+      "2026-07": 1238500,
+      "2026-08": 1252000,
+      "2026-09": 1239000,
+      "2026-10": 1189000,
+      "2026-11": 1057500
+    },
+    "monthly_gross_credits_pkr": {
+      "2026-06": 1243500,
+      "2026-07": 1238500,
+      "2026-08": 1252000,
+      "2026-09": 1326000,
+      "2026-10": 1189000,
+      "2026-11": 1057500
+    },
+    "monthly_debits_pkr": {
+      "2026-06": 893000,
+      "2026-07": 788000,
+      "2026-08": 926000,
+      "2026-09": 986500,
+      "2026-10": 865000,
+      "2026-11": 778000
+    },
+    "avg_monthly_net_cash_flow_pkr": 345000,
+    "inflow_volatility_cv": 0.057,
+    "returned_items_count": 1,
+    "returned_items_note": null,
+    "returned_items": [
+      {
+        "date": "2026-09-19",
+        "cheque_no": "400118",
+        "amount_pkr": 87000,
+        "counterparty": "Walk-In Counter",
+        "evidence": [
+          {
+            "doc": "bank_statement.csv",
+            "page": null,
+            "row": 75,
+            "snippet": "2026-09-19,RETURNED CHQ 400118 INSUFFICIENT FUNDS WALK-IN COUNTER,87000,,2331000"
+          }
+        ]
+      }
+    ],
+    "top_customer": "Shah Motors",
+    "top_customer_concentration": 0.33,
+    "customer_shares": {
+      "Shah Motors": 0.33,
+      "Bismillah Garage": 0.207,
+      "City Rickshaw Co": 0.198,
+      "Lahore Auto Workshop": 0.163,
+      "Walk-In Counter": 0.102
+    },
+    "excluded_credits": [
+      {
+        "date": "2026-09-17",
+        "amount_pkr": 87000,
+        "category": "returned_cheque_deposit",
+        "description": "CHQ DEP 400118 WALK-IN COUNTER",
+        "reason": "cheque 400118 returned unpaid on 2026-09-19",
+        "evidence": [
+          {
+            "doc": "bank_statement.csv",
+            "page": null,
+            "row": 71,
+            "snippet": "2026-09-17,CHQ DEP 400118 WALK-IN COUNTER,,87000,2246500"
+          }
+        ]
+      }
+    ],
+    "opening_balance_pkr": 420000,
+    "closing_balance_pkr": 2490000,
+    "min_balance_pkr": 212000,
+    "confidence": 0.97
+  },
+  "invoices": [
+    {
+      "doc": "invoice_MAP-1031.pdf",
+      "no": {
+        "value": "MAP-1031",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1031.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Invoice No MAP-1031"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "date": {
+        "value": "2026-10-14",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1031.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Date 2026-10-14"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "seller": {
+        "value": "Mehmood Auto Parts",
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1031.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Mehmood Auto Parts"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "bill_to": {
+        "value": "Shah Motors",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1031.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Bill To Shah Motors"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "seller_ntn": {
+        "value": "4417852-3",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1031.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Seller NTN 4417852-3"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "total_pkr": {
+        "value": 301000,
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1031.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "TOTAL PAYABLE: PKR 301,000"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "adjustments_pkr": {},
+      "lines_sum_pkr": 301000,
+      "expected_total_pkr": 301000,
+      "lines_sum_ok": true,
+      "lines": [
+        {
+          "description": "Brake pads (set)",
+          "qty": 40,
+          "unit_price": 2800,
+          "amount": 112000,
+          "line_math_ok": true,
+          "evidence": [
+            {
+              "doc": "invoice_MAP-1031.pdf",
+              "page": 1,
+              "row": null,
+              "snippet": "Brake pads (set) 40 2,800 112,000"
+            }
+          ]
+        },
+        {
+          "description": "Oil filter",
+          "qty": 120,
+          "unit_price": 650,
+          "amount": 78000,
+          "line_math_ok": true,
+          "evidence": [
+            {
+              "doc": "invoice_MAP-1031.pdf",
+              "page": 1,
+              "row": null,
+              "snippet": "Oil filter 120 650 78,000"
+            }
+          ]
+        },
+        {
+          "description": "Clutch plate",
+          "qty": 15,
+          "unit_price": 7400,
+          "amount": 111000,
+          "line_math_ok": true,
+          "evidence": [
+            {
+              "doc": "invoice_MAP-1031.pdf",
+              "page": 1,
+              "row": null,
+              "snippet": "Clutch plate 15 7,400 111,000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "doc": "invoice_MAP-1047.pdf",
+      "no": {
+        "value": "MAP-1047",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1047.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Invoice No MAP-1047"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "date": {
+        "value": "2026-11-03",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1047.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Date 2026-11-03"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "seller": {
+        "value": "Mehmood Auto Parts",
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1047.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Mehmood Auto Parts"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "bill_to": {
+        "value": "Lahore Auto Workshop",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1047.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Bill To Lahore Auto Workshop"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "seller_ntn": {
+        "value": "4417852-3",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1047.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Seller NTN 4417852-3"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "total_pkr": {
+        "value": 186000,
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_MAP-1047.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "TOTAL PAYABLE: PKR 186,000"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "adjustments_pkr": {},
+      "lines_sum_pkr": 186000,
+      "expected_total_pkr": 186000,
+      "lines_sum_ok": true,
+      "lines": [
+        {
+          "description": "Spark plug (x4)",
+          "qty": 60,
+          "unit_price": 1900,
+          "amount": 114000,
+          "line_math_ok": true,
+          "evidence": [
+            {
+              "doc": "invoice_MAP-1047.pdf",
+              "page": 1,
+              "row": null,
+              "snippet": "Spark plug (x4) 60 1,900 114,000"
+            }
+          ]
+        },
+        {
+          "description": "Air filter",
+          "qty": 80,
+          "unit_price": 900,
+          "amount": 72000,
+          "line_math_ok": true,
+          "evidence": [
+            {
+              "doc": "invoice_MAP-1047.pdf",
+              "page": 1,
+              "row": null,
+              "snippet": "Air filter 80 900 72,000"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "existing_financing": [],
+  "checks": [
+    {
+      "name": "identity_match",
+      "status": "PASS",
+      "detail": "CNIC on application 35202-4417852-3 matches CNIC card 35202-4417852-3; CNIC on registration certificate 35202-4417852-3 matches CNIC card 35202-4417852-3; application 'Faisal Mehmood' vs CNIC 'Faisal Mehmood': PASS (identical after normalisation); registration proprietor 'Faisal Mehmood' vs CNIC 'Faisal Mehmood': PASS (identical after normalisation); bank statement title (bank_statement.csv) 'FAISAL MEHMOOD' vs CNIC: PASS (identical after normalisation); date of birth on application 1984-03-12 matches CNIC 1984-03-12",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 4,
+          "snippet": "\"cnic\": \"35202-4417852-3\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "CNIC 35202-4417852-3"
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "35202-4417852-3"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 3,
+          "snippet": "\"full_name\": \"Faisal Mehmood\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Proprietor Faisal Mehmood"
+        },
+        {
+          "doc": "bank_statement.csv",
+          "page": null,
+          "row": null,
+          "snippet": "Title: FAISAL MEHMOOD"
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Name: Faisal Mehmood"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 5,
+          "snippet": "\"dob\": \"1984-03-12\","
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Birth 12.03.1984"
+        }
+      ]
+    },
+    {
+      "name": "business_name_match",
+      "status": "PASS",
+      "detail": "declared 'Mehmood Auto Parts' vs registration certificate 'Mehmood Auto Parts': PASS (identical after normalisation); invoice MAP-1031 letterhead 'Mehmood Auto Parts': PASS (identical after normalisation); invoice MAP-1047 letterhead 'Mehmood Auto Parts': PASS (identical after normalisation)",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 9,
+          "snippet": "\"name\": \"Mehmood Auto Parts\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Business name Mehmood Auto Parts"
+        },
+        {
+          "doc": "invoice_MAP-1031.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Mehmood Auto Parts"
+        },
+        {
+          "doc": "invoice_MAP-1047.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Mehmood Auto Parts"
+        }
+      ]
+    },
+    {
+      "name": "address_match",
+      "status": "PASS",
+      "detail": "declared 'Shop 14, Main Market, Gulberg III, Lahore' vs registration certificate 'Shop 14, Main Market, Gulberg III, Lahore': PASS (identical after normalisation); utility bill premises 'Shop 14, Main Market, Gulberg III, Lahore': PASS (identical after normalisation); invoice MAP-1031 seller address 'Shop 14, Main Market, Gulberg III, Lahore': PASS (identical after normalisation); invoice MAP-1047 seller address 'Shop 14, Main Market, Gulberg III, Lahore': PASS (identical after normalisation)",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 12,
+          "snippet": "\"address\": \"Shop 14, Main Market, Gulberg III, Lahore\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Address Shop 14, Main Market, Gulberg III, Lahore"
+        },
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Premises Shop 14, Main Market, Gulberg III, Lahore"
+        },
+        {
+          "doc": "invoice_MAP-1031.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Seller Address Shop 14, Main Market, Gulberg III, Lahore"
+        },
+        {
+          "doc": "invoice_MAP-1047.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Seller Address Shop 14, Main Market, Gulberg III, Lahore"
+        }
+      ]
+    },
+    {
+      "name": "declared_vs_actual_revenue",
+      "status": "PASS",
+      "detail": "declared PKR 1,150,000/month vs average organic bank inflow PKR 1,203,250/month over 6 complete month(s) (Jun 2026, Jul 2026, Aug 2026, Sep 2026, Oct 2026, Nov 2026): 5% above declared (PASS within 25%, FAIL beyond 50%). Bank inflow is a proxy for revenue: unbanked cash sales are not visible.",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 22,
+          "snippet": "\"avg_monthly_revenue_pkr\": 1150000,"
+        }
+      ]
+    },
+    {
+      "name": "cnic_valid_at_application",
+      "status": "PASS",
+      "detail": "CNIC expiry 2031-01-05 is on/after application date 2026-12-01",
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Issue Date of Expiry 05.01.2021 05.01.2031"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 25,
+          "snippet": "\"application_date\": \"2026-12-01\","
+        }
+      ]
+    },
+    {
+      "name": "statement_completeness",
+      "status": "PASS",
+      "detail": "6 of 6 expected months complete (Jun 2026, Jul 2026, Aug 2026, Sep 2026, Oct 2026, Nov 2026 expected: the 6 full calendar months before the application date)",
+      "evidence": []
+    },
+    {
+      "name": "statement_balance_continuity",
+      "status": "PASS",
+      "detail": "every row satisfies previous balance + credit - debit = balance (119 rows)",
+      "evidence": []
+    },
+    {
+      "name": "existing_financing_disclosure",
+      "status": "PASS",
+      "detail": "application declares 'None'; no financing debits or facility letters found",
+      "evidence": []
+    },
+    {
+      "name": "invoice_arithmetic",
+      "status": "PASS",
+      "detail": "MAP-1031: lines sum PKR 301,000 vs stated total PKR 301,000 OK; MAP-1047: lines sum PKR 186,000 vs stated total PKR 186,000 OK",
+      "evidence": []
+    },
+    {
+      "name": "invoice_customers_on_statement",
+      "status": "PASS",
+      "detail": "MAP-1031 customer 'Shah Motors' pays into the account; MAP-1047 customer 'Lahore Auto Workshop' pays into the account",
+      "evidence": [
+        {
+          "doc": "invoice_MAP-1031.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Bill To Shah Motors"
+        },
+        {
+          "doc": "invoice_MAP-1047.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Bill To Lahore Auto Workshop"
+        }
+      ]
+    },
+    {
+      "name": "utility_bill_recency",
+      "status": "PASS",
+      "detail": "bill for Nov 2026 is 1 month(s) before the application (limit 3)",
+      "evidence": [
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Billing month NOV-2026"
+        }
+      ]
+    },
+    {
+      "name": "utility_bill_holder",
+      "status": "PASS",
+      "detail": "consumer 'FAISAL MEHMOOD' vs applicant: PASS (identical after normalisation)",
+      "evidence": [
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Consumer name FAISAL MEHMOOD"
+        }
+      ]
+    },
+    {
+      "name": "document_validity",
+      "status": "PASS",
+      "detail": "CNIC valid until 2031-01-05; utility bill: bill for Nov 2026 is 1 month(s) before the application (limit 3); latest statement transaction 2026-11-30 is 1 days before the application",
+      "evidence": []
+    },
+    {
+      "name": "document_integrity",
+      "status": "PASS",
+      "detail": "no text addressed to an automated reviewer found in any document",
+      "evidence": []
+    }
+  ],
+  "flags": [
+    {
+      "severity": "LOW",
+      "title": "1 returned cheque in Sep 2026",
+      "detail": "cheque 400118 (Walk-In Counter, PKR 87,000) returned 2026-09-19. Total PKR 87,000. These are customer cheques deposited by the applicant that bounced; the original deposits are excluded from inflow.",
+      "evidence": [
+        {
+          "doc": "bank_statement.csv",
+          "page": null,
+          "row": 75,
+          "snippet": "2026-09-19,RETURNED CHQ 400118 INSUFFICIENT FUNDS WALK-IN COUNTER,87000,,2331000"
+        }
+      ],
+      "code": "returned_items",
+      "triage_effect": null
+    }
+  ],
+  "open_questions": [
+    "Were the returned cheques (400118 from Walk-In Counter) later recovered, and how?"
+  ],
+  "requested_documents": [],
+  "triage": {
+    "outcome": "READY_FOR_REVIEW",
+    "reason": "The triage outcome for this case is READY_FOR_REVIEW, supported by six complete months of cash flow data showing an average monthly organic inflow of 1,203,250 PKR, an average monthly net cash flow of 345,000 PKR, an inflow volatility CV of 0.057, and a top customer concentration of 33.0 percent. Secondary flags consist of one returned cheque in September 2026 rated as low severity, alongside one open question and no missing documents or escalation flags. This is a preparation outcome, not a credit decision.",
+    "rule": "ESCALATE if any flag requires escalation; else NEEDS_DOCUMENTS if any required document is missing/unreadable/expired; else READY_FOR_REVIEW",
+    "driving_flags": [],
+    "summary_source": "gemini"
+  },
+  "transactions": [
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-01",
+      "description": "CASH DEP BY LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 123500,
+      "balance": 543500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 3
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-01",
+      "description": "SHOP RENT",
+      "debit": 85000,
+      "credit": 0,
+      "balance": 458500,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 4
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-03",
+      "description": "SALARIES TRANSFER",
+      "debit": 121000,
+      "credit": 0,
+      "balance": 337500,
+      "category": "debit",
+      "counterparty": "SALARIES TRANSFER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 5
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-06",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 112500,
+      "balance": 450000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 6
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-06",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 238000,
+      "credit": 0,
+      "balance": 212000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 7
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-08",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 157500,
+      "balance": 369500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 8
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-08",
+      "description": "IBFT CR LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 123500,
+      "balance": 493000,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 9
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-10",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 132000,
+      "balance": 625000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 10
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-10",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 130000,
+      "balance": 755000,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 11
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-17",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 158500,
+      "balance": 913500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 12
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-18",
+      "description": "CHQ DEP 400101 LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 76500,
+      "balance": 990000,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": "400101",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 13
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-19",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 189000,
+      "credit": 0,
+      "balance": 801000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 14
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-19",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 237000,
+      "credit": 0,
+      "balance": 564000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 15
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-22",
+      "description": "CHQ DEP 400103 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 22500,
+      "balance": 586500,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400103",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 16
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-22",
+      "description": "LAHORE POWER UTILITY",
+      "debit": 23000,
+      "credit": 0,
+      "balance": 563500,
+      "category": "debit",
+      "counterparty": "LAHORE POWER UTILITY",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 17
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-24",
+      "description": "CHQ DEP 400102 LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 74000,
+      "balance": 637500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": "400102",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 18
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-30",
+      "description": "IBFT CR BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 88500,
+      "balance": 726000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 19
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-06-30",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 44500,
+      "balance": 770500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 20
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-01",
+      "description": "CHQ DEP 400105 WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 65000,
+      "balance": 835500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": "400105",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 21
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-01",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 167000,
+      "credit": 0,
+      "balance": 668500,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 22
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-02",
+      "description": "IBFT CR BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 109500,
+      "balance": 778000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 23
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-03",
+      "description": "CASH DEP BY CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 134000,
+      "balance": 912000,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 24
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-03",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 106500,
+      "balance": 1018500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 25
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-04",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 101000,
+      "balance": 1119500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 26
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-04",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 72500,
+      "balance": 1192000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 27
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-10",
+      "description": "CASH DEP BY BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 103000,
+      "balance": 1295000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 28
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-11",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 194000,
+      "credit": 0,
+      "balance": 1101000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 29
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-13",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 192000,
+      "credit": 0,
+      "balance": 909000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 30
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-15",
+      "description": "SALARIES TRANSFER",
+      "debit": 132000,
+      "credit": 0,
+      "balance": 777000,
+      "category": "debit",
+      "counterparty": "SALARIES TRANSFER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 31
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-21",
+      "description": "CHQ DEP 400106 CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 140000,
+      "balance": 917000,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": "400106",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 32
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-24",
+      "description": "LAHORE POWER UTILITY",
+      "debit": 18000,
+      "credit": 0,
+      "balance": 899000,
+      "category": "debit",
+      "counterparty": "LAHORE POWER UTILITY",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 33
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-25",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 137000,
+      "balance": 1036000,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 34
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-25",
+      "description": "CHQ DEP 400104 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 133000,
+      "balance": 1169000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400104",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 35
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-25",
+      "description": "SHOP RENT",
+      "debit": 85000,
+      "credit": 0,
+      "balance": 1084000,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 36
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-07-30",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 137000,
+      "balance": 1221000,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 37
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-01",
+      "description": "LAHORE POWER UTILITY",
+      "debit": 23000,
+      "credit": 0,
+      "balance": 1198000,
+      "category": "debit",
+      "counterparty": "LAHORE POWER UTILITY",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 38
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-06",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 113000,
+      "balance": 1311000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 39
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-08",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 216000,
+      "credit": 0,
+      "balance": 1095000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 40
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-10",
+      "description": "CHQ DEP 400112 LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 156000,
+      "balance": 1251000,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": "400112",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 41
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-10",
+      "description": "SHOP RENT",
+      "debit": 85000,
+      "credit": 0,
+      "balance": 1166000,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 42
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-11",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 126000,
+      "balance": 1292000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 43
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-12",
+      "description": "CHQ DEP 400107 CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 72500,
+      "balance": 1364500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": "400107",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 44
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-17",
+      "description": "CASH DEP BY WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 34000,
+      "balance": 1398500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 45
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-18",
+      "description": "CASH DEP BY LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 114000,
+      "balance": 1512500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 46
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-18",
+      "description": "CHQ DEP 400108 SHAH MOTORS",
+      "debit": 0,
+      "credit": 107500,
+      "balance": 1620000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": "400108",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 47
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-18",
+      "description": "IBFT CR BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 64000,
+      "balance": 1684000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 48
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-20",
+      "description": "CHQ DEP 400111 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 135500,
+      "balance": 1819500,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400111",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 49
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-22",
+      "description": "SALARIES TRANSFER",
+      "debit": 136000,
+      "credit": 0,
+      "balance": 1683500,
+      "category": "debit",
+      "counterparty": "SALARIES TRANSFER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 50
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-24",
+      "description": "CHQ DEP 400110 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 29500,
+      "balance": 1713000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400110",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 51
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-26",
+      "description": "IBFT CR LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 75000,
+      "balance": 1788000,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 52
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-26",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 215000,
+      "credit": 0,
+      "balance": 1573000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 53
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-27",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 251000,
+      "credit": 0,
+      "balance": 1322000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 54
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-28",
+      "description": "IBFT CR BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 96500,
+      "balance": 1418500,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 55
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-28",
+      "description": "CHQ DEP 400109 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 56500,
+      "balance": 1475000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400109",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 56
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-08-29",
+      "description": "CASH DEP BY SHAH MOTORS",
+      "debit": 0,
+      "credit": 72000,
+      "balance": 1547000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 57
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-02",
+      "description": "CHQ DEP 400116 SHAH MOTORS",
+      "debit": 0,
+      "credit": 154500,
+      "balance": 1701500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": "400116",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 58
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-05",
+      "description": "CHQ DEP 400114 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 119500,
+      "balance": 1821000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400114",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 59
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-05",
+      "description": "IBFT CR LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 52500,
+      "balance": 1873500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 60
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-08",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 140000,
+      "balance": 2013500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 61
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-09",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 105000,
+      "balance": 2118500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 62
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-10",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 134000,
+      "balance": 2252500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 63
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-10",
+      "description": "SALARIES TRANSFER",
+      "debit": 131000,
+      "credit": 0,
+      "balance": 2121500,
+      "category": "debit",
+      "counterparty": "SALARIES TRANSFER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 64
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-11",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 44500,
+      "balance": 2166000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 65
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-11",
+      "description": "CHQ DEP 400113 SHAH MOTORS",
+      "debit": 0,
+      "credit": 35000,
+      "balance": 2201000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": "400113",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 66
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-12",
+      "description": "CHQ DEP 400115 CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 26000,
+      "balance": 2227000,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": "400115",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 67
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-14",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 118000,
+      "balance": 2345000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 68
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-15",
+      "description": "CHQ DEP 400119 SHAH MOTORS",
+      "debit": 0,
+      "credit": 52500,
+      "balance": 2397500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": "400119",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 69
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-16",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 238000,
+      "credit": 0,
+      "balance": 2159500,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 70
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-17",
+      "description": "CHQ DEP 400118 WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 87000,
+      "balance": 2246500,
+      "category": "returned_cheque_deposit",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": "400118",
+      "note": "cheque 400118 returned unpaid on 2026-09-19",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 71
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-18",
+      "description": "CASH DEP BY BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 146500,
+      "balance": 2393000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 72
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-18",
+      "description": "CASH DEP BY SHAH MOTORS",
+      "debit": 0,
+      "credit": 25500,
+      "balance": 2418500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 73
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-19",
+      "description": "RETURNED CHQ CHARGES",
+      "debit": 500,
+      "credit": 0,
+      "balance": 2418000,
+      "category": "debit",
+      "counterparty": "CHARGES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 74
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-19",
+      "description": "RETURNED CHQ 400118 INSUFFICIENT FUNDS WALK-IN COUNTER",
+      "debit": 87000,
+      "credit": 0,
+      "balance": 2331000,
+      "category": "returned_item",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": "400118",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 75
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-25",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 251000,
+      "credit": 0,
+      "balance": 2080000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 76
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-28",
+      "description": "LAHORE POWER UTILITY",
+      "debit": 21000,
+      "credit": 0,
+      "balance": 2059000,
+      "category": "debit",
+      "counterparty": "LAHORE POWER UTILITY",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 77
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-28",
+      "description": "SHOP RENT",
+      "debit": 85000,
+      "credit": 0,
+      "balance": 1974000,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 78
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-28",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 173000,
+      "credit": 0,
+      "balance": 1801000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 79
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-09-29",
+      "description": "CHQ DEP 400117 LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 85500,
+      "balance": 1886500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": "400117",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 80
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-02",
+      "description": "CHQ DEP 400124 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 69000,
+      "balance": 1955500,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400124",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 81
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-06",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 248000,
+      "credit": 0,
+      "balance": 1707500,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 82
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-07",
+      "description": "IBFT CR LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 55000,
+      "balance": 1762500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 83
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-08",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 191000,
+      "credit": 0,
+      "balance": 1571500,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 84
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-09",
+      "description": "CHQ DEP 400126 CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 60500,
+      "balance": 1632000,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": "400126",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 85
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-10",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 29000,
+      "balance": 1661000,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 86
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-12",
+      "description": "IBFT CR LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 22500,
+      "balance": 1683500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 87
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-13",
+      "description": "SALARIES TRANSFER",
+      "debit": 127000,
+      "credit": 0,
+      "balance": 1556500,
+      "category": "debit",
+      "counterparty": "SALARIES TRANSFER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 88
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-14",
+      "description": "CASH DEP BY LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 93000,
+      "balance": 1649500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 89
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-14",
+      "description": "CHQ DEP 400125 LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 35000,
+      "balance": 1684500,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": "400125",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 90
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-14",
+      "description": "SHOP RENT",
+      "debit": 85000,
+      "credit": 0,
+      "balance": 1599500,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 91
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-19",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 50000,
+      "balance": 1649500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 92
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-20",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 79500,
+      "balance": 1729000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 93
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-20",
+      "description": "CHQ DEP 400120 CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 55000,
+      "balance": 1784000,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": "400120",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 94
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-21",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 143000,
+      "balance": 1927000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 95
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-21",
+      "description": "CHQ DEP 400123 LAHORE AUTO WORKSHOP",
+      "debit": 0,
+      "credit": 93000,
+      "balance": 2020000,
+      "category": "organic",
+      "counterparty": "LAHORE AUTO WORKSHOP",
+      "cheque_no": "400123",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 96
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-22",
+      "description": "LAHORE POWER UTILITY",
+      "debit": 22000,
+      "credit": 0,
+      "balance": 1998000,
+      "category": "debit",
+      "counterparty": "LAHORE POWER UTILITY",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 97
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-22",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 192000,
+      "credit": 0,
+      "balance": 1806000,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 98
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-26",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 84000,
+      "balance": 1890000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 99
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-28",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 79500,
+      "balance": 1969500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 100
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-28",
+      "description": "IBFT CR SHAH MOTORS",
+      "debit": 0,
+      "credit": 54500,
+      "balance": 2024000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 101
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-28",
+      "description": "CHQ DEP 400121 SHAH MOTORS",
+      "debit": 0,
+      "credit": 33500,
+      "balance": 2057500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": "400121",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 102
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-31",
+      "description": "IBFT CR BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 89500,
+      "balance": 2147000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 103
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-10-31",
+      "description": "CHQ DEP 400122 SHAH MOTORS",
+      "debit": 0,
+      "credit": 63500,
+      "balance": 2210500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": "400122",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 104
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-03",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 20000,
+      "balance": 2230500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 105
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-05",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 73000,
+      "balance": 2303500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 106
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-05",
+      "description": "IBFT CR BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 22500,
+      "balance": 2326000,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 107
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-09",
+      "description": "IBFT CR CITY RICKSHAW CO",
+      "debit": 0,
+      "credit": 66500,
+      "balance": 2392500,
+      "category": "organic",
+      "counterparty": "CITY RICKSHAW CO",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 108
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-10",
+      "description": "CHQ DEP 400128 BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 143000,
+      "balance": 2535500,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": "400128",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 109
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-12",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 121000,
+      "balance": 2656500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 110
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-12",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 206000,
+      "credit": 0,
+      "balance": 2450500,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 111
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-13",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 158000,
+      "credit": 0,
+      "balance": 2292500,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 112
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-14",
+      "description": "SALARIES TRANSFER",
+      "debit": 121000,
+      "credit": 0,
+      "balance": 2171500,
+      "category": "debit",
+      "counterparty": "SALARIES TRANSFER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 113
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-17",
+      "description": "SHOP RENT",
+      "debit": 85000,
+      "credit": 0,
+      "balance": 2086500,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 114
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-21",
+      "description": "CASH DEP BY BISMILLAH GARAGE",
+      "debit": 0,
+      "credit": 65000,
+      "balance": 2151500,
+      "category": "organic",
+      "counterparty": "BISMILLAH GARAGE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 115
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-25",
+      "description": "CASH DEP BY WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 149000,
+      "balance": 2300500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 116
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-26",
+      "description": "CASH DEP BY SHAH MOTORS",
+      "debit": 0,
+      "credit": 128000,
+      "balance": 2428500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 117
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-26",
+      "description": "SUPPLIER PAYMENT ATLAS SPARES",
+      "debit": 180000,
+      "credit": 0,
+      "balance": 2248500,
+      "category": "debit",
+      "counterparty": "ATLAS SPARES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 118
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-27",
+      "description": "CHQ DEP 400127 SHAH MOTORS",
+      "debit": 0,
+      "credit": 123000,
+      "balance": 2371500,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": "400127",
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 119
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-27",
+      "description": "LAHORE POWER UTILITY",
+      "debit": 28000,
+      "credit": 0,
+      "balance": 2343500,
+      "category": "debit",
+      "counterparty": "LAHORE POWER UTILITY",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 120
+    },
+    {
+      "account": "0412-7780031-01",
+      "date": "2026-11-30",
+      "description": "CASH DEP BY SHAH MOTORS",
+      "debit": 0,
+      "credit": 146500,
+      "balance": 2490000,
+      "category": "organic",
+      "counterparty": "SHAH MOTORS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "bank_statement.csv",
+      "page": null,
+      "row": 121
+    }
+  ],
+  "run": {
+    "latency_ms": 1711,
+    "cost_usd": 0.000126,
+    "models": [
+      "tesseract (local OCR)",
+      "rules",
+      "gemini (gemini-2.5-flash)"
+    ],
+    "external_calls": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_provenance": "HAND-LABELLED during development by reading the raw files in case-packs/pack-B (not produced by the system). Labelled with an AI assistant reading the CSV/PDF text line by line; must be re-checked by a human before being relied on. Cash-flow amounts are deliberately NOT labelled.",
+  "pack": "B",
+  "fields": {
+    "applicant.cnic": "33100-6620417-5",
+    "applicant.cnic_expiry": "2032-02-14",
+    "applicant.name": "Muhammad Usman Tariq",
+    "business.name": "Usman Textile Traders",
+    "business.registration_no": "RF-FSD-2020-01377",
+    "business.declared_avg_monthly_revenue_pkr": 2400000
+  },
+  "metrics": {
+    "months_covered": {"expected": 5, "_why": "Jun, Jul, Aug, Oct, Nov; no statement covers Sep (files: 01-Jun..31-Jul, 20-Jul..31-Aug, 01-Oct..30-Nov)"},
+    "missing_months": {"expected": ["2026-09"]},
+    "returned_items_count": {"expected": 3, "_why": "RETURNED CHQ 400104 (30-Jul), 400106 (17-Aug), 400112 (14-Nov)"}
+  },
+  "checks": {
+    "identity_match": "SOFT_MATCH",
+    "address_match": "SOFT_MATCH",
+    "cnic_valid_at_application": "PASS",
+    "statement_completeness": "FAIL",
+    "declared_vs_actual_revenue": "FAIL"
+  },
+  "invoices": {"UTT-552": {"total_pkr": 509000, "lines_sum_ok": true}},
+  "flags": [
+    {"severity": "HIGH", "match": "statement missing.*sep 2026"},
+    {"severity": "HIGH", "match": "sent back", "_why": "PKR 15,00,000 IBFT CR AL-NOOR TRADERS 14-Oct, IBFT DR AL-NOOR TRADERS 14,90,000 on 16-Oct"},
+    {"severity": "HIGH", "match": "declared revenue"},
+    {"severity": "MEDIUM", "match": "3 returned cheques"},
+    {"severity": "MEDIUM", "match": "another account", "_why": "05-Aug IBFT FROM OWN A/C MEEZAN-0123 3,00,000"}
+  ],
+  "flags_exhaustive": false,
+  "triage": "ESCALATE"
+}

@@ -1,0 +1,2415 @@
+{
+  "case_id": "pack-B",
+  "generated_at": "2026-12-06T14:03:22+00:00",
+  "documents": [
+    {
+      "doc": "application.json",
+      "detected_type": "application",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 1,
+      "pages": null,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "business_registration.pdf",
+      "detected_type": "business_registration",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "cnic_front.jpg",
+      "detected_type": "cnic",
+      "status": "PARSED",
+      "notes": "local OCR, mean word confidence 0.94",
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [
+        1
+      ],
+      "page_status": null
+    },
+    {
+      "doc": "invoice_UTT-552.pdf",
+      "detected_type": "invoice",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "statement_jul-aug.csv",
+      "detected_type": "bank_statement",
+      "status": "PARSED",
+      "notes": "25 transactions; account 1101-2290044-02; title 'M. USMAN'; period 2026-07-20 to 2026-08-31",
+      "type_confidence": 0.99,
+      "pages": null,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "statement_jun-jul.csv",
+      "detected_type": "bank_statement",
+      "status": "PARSED",
+      "notes": "34 transactions; account 1101-2290044-02; title 'M. USMAN'; period 2026-06-01 to 2026-07-31",
+      "type_confidence": 0.99,
+      "pages": null,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "statement_oct-nov.csv",
+      "detected_type": "bank_statement",
+      "status": "PARSED",
+      "notes": "33 transactions; account 1101-2290044-02; title 'M. USMAN'; period 2026-10-01 to 2026-11-30",
+      "type_confidence": 0.99,
+      "pages": null,
+      "ocr_pages": [],
+      "page_status": null
+    },
+    {
+      "doc": "utility_bill.pdf",
+      "detected_type": "utility_bill",
+      "status": "PARSED",
+      "notes": null,
+      "type_confidence": 0.99,
+      "pages": 1,
+      "ocr_pages": [],
+      "page_status": null
+    }
+  ],
+  "applicant": {
+    "name": {
+      "value": "Muhammad Usman Tariq",
+      "confidence": 0.7,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Name: Muhammad Usman Tariq"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 3,
+          "snippet": "\"full_name\": \"Usman Tariq\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Proprietor Muhammad Usman Tariq"
+        }
+      ],
+      "needs_review": true,
+      "source": "cnic",
+      "agreement": {
+        "application": "SOFT_MATCH",
+        "registration": "PASS"
+      }
+    },
+    "cnic": {
+      "value": "33100-6620417-5",
+      "confidence": 0.98,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "33100-6620417-5"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 4,
+          "snippet": "\"cnic\": \"33100-6620417-5\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "CNIC 33100-6620417-5"
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic",
+      "agreement": {
+        "application": "PASS",
+        "registration": "PASS"
+      }
+    },
+    "cnic_expiry": {
+      "value": "2032-02-14",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Issue Date of Expiry 14.02.2022 14.02.2032"
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic"
+    },
+    "date_of_birth": {
+      "value": "1988-09-21",
+      "confidence": 0.96,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Birth 21.09.1988"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 5,
+          "snippet": "\"dob\": \"1988-09-21\","
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic",
+      "agreement": {
+        "application": "PASS"
+      }
+    },
+    "father_name": {
+      "value": "Tariq Mehmood",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Father Name: Tariq Mehmood"
+        }
+      ],
+      "needs_review": false,
+      "source": "cnic"
+    }
+  },
+  "business": {
+    "name": {
+      "value": "Usman Textile Traders",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Business name Usman Textile Traders"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 9,
+          "snippet": "\"name\": \"Usman Textile Traders\","
+        },
+        {
+          "doc": "invoice_UTT-552.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Usman Textile Traders"
+        }
+      ],
+      "needs_review": false,
+      "source": "registration",
+      "agreement": {
+        "application": "PASS",
+        "invoice": "PASS"
+      }
+    },
+    "address": {
+      "value": "Shop 7, Kapra Market, Faisalabad",
+      "confidence": 0.75,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 12,
+          "snippet": "\"address\": \"Shop 7, Kapra Market, Faisalabad\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Address Shop 7, Kapra Market, Faisalabad"
+        },
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Premises Shop No. 7, Cloth Mkt, Faisalabad"
+        }
+      ],
+      "needs_review": true,
+      "source": "application",
+      "agreement": {
+        "registration": "PASS",
+        "utility_bill": "SOFT_MATCH"
+      }
+    },
+    "registration_no": {
+      "value": "RF-FSD-2020-01377",
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Registration no RF-FSD-2020-01377"
+        }
+      ],
+      "needs_review": false,
+      "source": "registration"
+    },
+    "declared_avg_monthly_revenue_pkr": {
+      "value": 2400000,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 22,
+          "snippet": "\"avg_monthly_revenue_pkr\": 2400000,"
+        }
+      ],
+      "needs_review": false,
+      "source": "application"
+    },
+    "type": {
+      "value": "Sole proprietorship",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 10,
+          "snippet": "\"type\": \"Sole proprietorship\","
+        }
+      ],
+      "needs_review": false,
+      "source": "application"
+    },
+    "years_in_operation": {
+      "value": 6,
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 13,
+          "snippet": "\"years_in_operation\": 6"
+        }
+      ],
+      "needs_review": false,
+      "source": "application"
+    }
+  },
+  "financing_request": {
+    "product": "Murabaha working capital",
+    "requested_amount": 5000000,
+    "tenor_months": 12
+  },
+  "metrics": {
+    "statement_period": {
+      "from": "2026-06-02",
+      "to": "2026-11-28"
+    },
+    "accounts": [
+      {
+        "account_no": "1101-2290044-02",
+        "transactions": 86,
+        "files": [
+          "statement_jun-jul.csv",
+          "statement_jul-aug.csv",
+          "statement_oct-nov.csv"
+        ],
+        "analysed": true
+      }
+    ],
+    "months_covered": 5,
+    "months_list": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-10",
+      "2026-11"
+    ],
+    "partial_months": [],
+    "missing_months": [
+      "2026-09"
+    ],
+    "expected_months": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "avg_monthly_inflow_pkr": 912200,
+    "inflow_definition": "Inflow = every credit on the statement EXCEPT: deposits of cheques later returned unpaid; transfers from the applicant's own accounts; funds sent back to the same counterparty within 7 days at >=90% of the amount (round trips); loan/finance disbursements; reversals/refunds. Averages and volatility use only complete calendar months (fully inside a statement period, no unreadable pages, balance reconciles). Net cash flow = (all credits - all debits) in those months / number of months. Volatility = population std dev of monthly inflow / mean. Concentration = largest named payer's share of inflow (walk-in/counter/cash deposits are kept in the total but cannot be a 'customer'). Rows present in two overlapping statement files are counted once.",
+    "monthly_inflow_pkr": {
+      "2026-06": 1036000,
+      "2026-07": 914000,
+      "2026-08": 968000,
+      "2026-10": 854500,
+      "2026-11": 788500
+    },
+    "monthly_inflow_all_months_pkr": {
+      "2026-06": 1036000,
+      "2026-07": 914000,
+      "2026-08": 968000,
+      "2026-10": 854500,
+      "2026-11": 788500
+    },
+    "monthly_gross_credits_pkr": {
+      "2026-06": 1036000,
+      "2026-07": 978500,
+      "2026-08": 1368500,
+      "2026-10": 2354500,
+      "2026-11": 874000
+    },
+    "monthly_debits_pkr": {
+      "2026-06": 671000,
+      "2026-07": 834000,
+      "2026-08": 690000,
+      "2026-10": 2130000,
+      "2026-11": 729000
+    },
+    "avg_monthly_net_cash_flow_pkr": 311500,
+    "inflow_volatility_cv": 0.094,
+    "returned_items_count": 3,
+    "returned_items_note": null,
+    "returned_items": [
+      {
+        "date": "2026-07-30",
+        "cheque_no": "400104",
+        "amount_pkr": 64500,
+        "counterparty": "Ghani Garments",
+        "evidence": [
+          {
+            "doc": "statement_jun-jul.csv",
+            "page": null,
+            "row": 38,
+            "snippet": "30-Jul-2026,RETURNED CHQ 400104 INSUFFICIENT FUNDS GHANI GARMENTS,\"(64,500)\",\"Rs. 8,19,500\""
+          }
+        ]
+      },
+      {
+        "date": "2026-08-17",
+        "cheque_no": "400106",
+        "amount_pkr": 100500,
+        "counterparty": "Walk-In Counter",
+        "evidence": [
+          {
+            "doc": "statement_jul-aug.csv",
+            "page": null,
+            "row": 24,
+            "snippet": "17-Aug-2026,RETURNED CHQ 400106 INSUFFICIENT FUNDS WALK-IN COUNTER,\"(1,00,500)\",\"Rs. 11,33,000\""
+          }
+        ]
+      },
+      {
+        "date": "2026-11-14",
+        "cheque_no": "400112",
+        "amount_pkr": 85500,
+        "counterparty": "Rehman Fabrics",
+        "evidence": [
+          {
+            "doc": "statement_oct-nov.csv",
+            "page": null,
+            "row": 30,
+            "snippet": "14-Nov-2026,RETURNED CHQ 400112 INSUFFICIENT FUNDS REHMAN FABRICS,\"(85,500)\",\"Rs. 17,42,500\""
+          }
+        ]
+      }
+    ],
+    "top_customer": "Al-Madina Cloth House",
+    "top_customer_concentration": 0.334,
+    "customer_shares": {
+      "Al-Madina Cloth House": 0.334,
+      "Rehman Fabrics": 0.215,
+      "Noor Collection": 0.177,
+      "Walk-In Counter": 0.149,
+      "Ghani Garments": 0.125
+    },
+    "excluded_credits": [
+      {
+        "date": "2026-07-28",
+        "amount_pkr": 64500,
+        "category": "returned_cheque_deposit",
+        "description": "CHQ DEP 400104 GHANI GARMENTS",
+        "reason": "cheque 400104 returned unpaid on 2026-07-30",
+        "evidence": [
+          {
+            "doc": "statement_jun-jul.csv",
+            "page": null,
+            "row": 35,
+            "snippet": "28-Jul-2026,CHQ DEP 400104 GHANI GARMENTS,\"64,500\",\"Rs. 7,26,000\""
+          }
+        ]
+      },
+      {
+        "date": "2026-08-05",
+        "amount_pkr": 300000,
+        "category": "own_account_transfer",
+        "description": "IBFT FROM OWN A/C MEEZAN-0123",
+        "reason": "transfer from the applicant's own account; not revenue",
+        "evidence": [
+          {
+            "doc": "statement_jul-aug.csv",
+            "page": null,
+            "row": 15,
+            "snippet": "05-Aug-2026,IBFT FROM OWN A/C MEEZAN-0123,\"3,00,000\",\"Rs. 13,16,500\""
+          }
+        ]
+      },
+      {
+        "date": "2026-08-15",
+        "amount_pkr": 100500,
+        "category": "returned_cheque_deposit",
+        "description": "CHQ DEP 400106 WALK-IN COUNTER",
+        "reason": "cheque 400106 returned unpaid on 2026-08-17",
+        "evidence": [
+          {
+            "doc": "statement_jul-aug.csv",
+            "page": null,
+            "row": 22,
+            "snippet": "15-Aug-2026,CHQ DEP 400106 WALK-IN COUNTER,\"Rs. 1,00,500\",\"Rs. 12,34,000\""
+          }
+        ]
+      },
+      {
+        "date": "2026-10-14",
+        "amount_pkr": 1500000,
+        "category": "round_trip",
+        "description": "IBFT CR AL-NOOR TRADERS",
+        "reason": "PKR 1,490,000 sent back to AL-NOOR TRADERS on 2026-10-16",
+        "evidence": [
+          {
+            "doc": "statement_oct-nov.csv",
+            "page": null,
+            "row": 11,
+            "snippet": "14-Oct-2026,IBFT CR AL-NOOR TRADERS,\"15,00,000\",\"Rs. 34,13,000\""
+          }
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "amount_pkr": 85500,
+        "category": "returned_cheque_deposit",
+        "description": "CHQ DEP 400112 REHMAN FABRICS",
+        "reason": "cheque 400112 returned unpaid on 2026-11-14",
+        "evidence": [
+          {
+            "doc": "statement_oct-nov.csv",
+            "page": null,
+            "row": 27,
+            "snippet": "12-Nov-2026,CHQ DEP 400112 REHMAN FABRICS,\"Rs. 85,500\",\"Rs. 17,28,000\""
+          }
+        ]
+      }
+    ],
+    "opening_balance_pkr": 310000,
+    "closing_balance_pkr": 1867500,
+    "min_balance_pkr": 340000,
+    "confidence": 0.85
+  },
+  "invoices": [
+    {
+      "doc": "invoice_UTT-552.pdf",
+      "no": {
+        "value": "UTT-552",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_UTT-552.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Invoice No UTT-552"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "date": {
+        "value": "2026-10-21",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_UTT-552.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Date 2026-10-21"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "seller": {
+        "value": "Usman Textile Traders",
+        "confidence": 0.81,
+        "evidence": [
+          {
+            "doc": "invoice_UTT-552.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Usman Textile Traders"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "bill_to": {
+        "value": "Al-Madina Cloth House",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_UTT-552.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Bill To Al-Madina Cloth House"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "seller_ntn": {
+        "value": "6620417-5",
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_UTT-552.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "Seller NTN 6620417-5"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "total_pkr": {
+        "value": 509000,
+        "confidence": 0.87,
+        "evidence": [
+          {
+            "doc": "invoice_UTT-552.pdf",
+            "page": 1,
+            "row": null,
+            "snippet": "TOTAL PAYABLE: PKR 509,000"
+          }
+        ],
+        "needs_review": false,
+        "source": "document"
+      },
+      "adjustments_pkr": {},
+      "lines_sum_pkr": 509000,
+      "expected_total_pkr": 509000,
+      "lines_sum_ok": true,
+      "lines": [
+        {
+          "description": "Lawn fabric (than)",
+          "qty": 30,
+          "unit_price": 9500,
+          "amount": 285000,
+          "line_math_ok": true,
+          "evidence": [
+            {
+              "doc": "invoice_UTT-552.pdf",
+              "page": 1,
+              "row": null,
+              "snippet": "Lawn fabric (than) 30 9,500 285,000"
+            }
+          ]
+        },
+        {
+          "description": "Cotton 60/60 (than)",
+          "qty": 20,
+          "unit_price": 11200,
+          "amount": 224000,
+          "line_math_ok": true,
+          "evidence": [
+            {
+              "doc": "invoice_UTT-552.pdf",
+              "page": 1,
+              "row": null,
+              "snippet": "Cotton 60/60 (than) 20 11,200 224,000"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "existing_financing": [],
+  "checks": [
+    {
+      "name": "identity_match",
+      "status": "SOFT_MATCH",
+      "detail": "CNIC on application 33100-6620417-5 matches CNIC card 33100-6620417-5; CNIC on registration certificate 33100-6620417-5 matches CNIC card 33100-6620417-5; application 'Usman Tariq' vs CNIC 'Muhammad Usman Tariq': SOFT_MATCH (partial match: missing token(s) MUHAMMAD); registration proprietor 'Muhammad Usman Tariq' vs CNIC 'Muhammad Usman Tariq': PASS (identical after normalisation); bank statement title (statement_jul-aug.csv) 'M. USMAN' vs CNIC: SOFT_MATCH (partial match: initial(s) M; missing token(s) TARIQ); bank statement title (statement_jun-jul.csv) 'M. USMAN' vs CNIC: SOFT_MATCH (partial match: initial(s) M; missing token(s) TARIQ); bank statement title (statement_oct-nov.csv) 'M. USMAN' vs CNIC: SOFT_MATCH (partial match: initial(s) M; missing token(s) TARIQ); date of birth on application 1988-09-21 matches CNIC 1988-09-21",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 4,
+          "snippet": "\"cnic\": \"33100-6620417-5\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "CNIC 33100-6620417-5"
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "33100-6620417-5"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 3,
+          "snippet": "\"full_name\": \"Usman Tariq\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Proprietor Muhammad Usman Tariq"
+        },
+        {
+          "doc": "statement_jul-aug.csv",
+          "page": null,
+          "row": null,
+          "snippet": "Title: M. USMAN"
+        },
+        {
+          "doc": "statement_jun-jul.csv",
+          "page": null,
+          "row": null,
+          "snippet": "Title: M. USMAN"
+        },
+        {
+          "doc": "statement_oct-nov.csv",
+          "page": null,
+          "row": null,
+          "snippet": "Title: M. USMAN"
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Name: Muhammad Usman Tariq"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 5,
+          "snippet": "\"dob\": \"1988-09-21\","
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Birth 21.09.1988"
+        }
+      ]
+    },
+    {
+      "name": "business_name_match",
+      "status": "PASS",
+      "detail": "declared 'Usman Textile Traders' vs registration certificate 'Usman Textile Traders': PASS (identical after normalisation); invoice UTT-552 letterhead 'Usman Textile Traders': PASS (identical after normalisation)",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 9,
+          "snippet": "\"name\": \"Usman Textile Traders\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Business name Usman Textile Traders"
+        },
+        {
+          "doc": "invoice_UTT-552.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Usman Textile Traders"
+        }
+      ]
+    },
+    {
+      "name": "address_match",
+      "status": "SOFT_MATCH",
+      "detail": "declared 'Shop 7, Kapra Market, Faisalabad' vs registration certificate 'Shop 7, Kapra Market, Faisalabad': PASS (identical after normalisation); utility bill premises 'Shop No. 7, Cloth Mkt, Faisalabad': SOFT_MATCH (same unit number(s) and city; differing words: cloth, kapra); invoice UTT-552 seller address 'Shop 7, Kapra Market, Faisalabad': PASS (identical after normalisation)",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 12,
+          "snippet": "\"address\": \"Shop 7, Kapra Market, Faisalabad\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Address Shop 7, Kapra Market, Faisalabad"
+        },
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Premises Shop No. 7, Cloth Mkt, Faisalabad"
+        },
+        {
+          "doc": "invoice_UTT-552.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Seller Address Shop 7, Kapra Market, Faisalabad"
+        }
+      ]
+    },
+    {
+      "name": "declared_vs_actual_revenue",
+      "status": "FAIL",
+      "detail": "declared PKR 2,400,000/month vs average organic bank inflow PKR 912,200/month over 5 complete month(s) (Jun 2026, Jul 2026, Aug 2026, Oct 2026, Nov 2026): 62% below declared (PASS within 25%, FAIL beyond 50%). Bank inflow is a proxy for revenue: unbanked cash sales are not visible.",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 22,
+          "snippet": "\"avg_monthly_revenue_pkr\": 2400000,"
+        }
+      ]
+    },
+    {
+      "name": "cnic_valid_at_application",
+      "status": "PASS",
+      "detail": "CNIC expiry 2032-02-14 is on/after application date 2026-12-01",
+      "evidence": [
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Issue Date of Expiry 14.02.2022 14.02.2032"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 26,
+          "snippet": "\"application_date\": \"2026-12-01\","
+        }
+      ]
+    },
+    {
+      "name": "statement_completeness",
+      "status": "FAIL",
+      "detail": "5 of 6 expected months complete (Jun 2026, Jul 2026, Aug 2026, Sep 2026, Oct 2026, Nov 2026 expected: the 6 full calendar months before the application date); missing: Sep 2026; 6 row(s) appear in two overlapping files (statement_jul-aug.csv) and were counted once",
+      "evidence": []
+    },
+    {
+      "name": "statement_balance_continuity",
+      "status": "PASS",
+      "detail": "every row satisfies previous balance + credit - debit = balance (86 rows)",
+      "evidence": []
+    },
+    {
+      "name": "existing_financing_disclosure",
+      "status": "PASS",
+      "detail": "application declares 'None'; no financing debits or facility letters found",
+      "evidence": []
+    },
+    {
+      "name": "invoice_arithmetic",
+      "status": "PASS",
+      "detail": "UTT-552: lines sum PKR 509,000 vs stated total PKR 509,000 OK",
+      "evidence": []
+    },
+    {
+      "name": "invoice_customers_on_statement",
+      "status": "PASS",
+      "detail": "UTT-552 customer 'Al-Madina Cloth House' pays into the account",
+      "evidence": [
+        {
+          "doc": "invoice_UTT-552.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Bill To Al-Madina Cloth House"
+        }
+      ]
+    },
+    {
+      "name": "utility_bill_recency",
+      "status": "PASS",
+      "detail": "bill for Nov 2026 is 1 month(s) before the application (limit 3)",
+      "evidence": [
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Billing month NOV-2026"
+        }
+      ]
+    },
+    {
+      "name": "utility_bill_holder",
+      "status": "PASS",
+      "detail": "consumer 'MUHAMMAD USMAN TARIQ' vs applicant: PASS (identical after normalisation)",
+      "evidence": [
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Consumer name MUHAMMAD USMAN TARIQ"
+        }
+      ]
+    },
+    {
+      "name": "document_validity",
+      "status": "PASS",
+      "detail": "CNIC valid until 2032-02-14; utility bill: bill for Nov 2026 is 1 month(s) before the application (limit 3); latest statement transaction 2026-11-28 is 3 days before the application",
+      "evidence": []
+    },
+    {
+      "name": "document_integrity",
+      "status": "PASS",
+      "detail": "no text addressed to an automated reviewer found in any document",
+      "evidence": []
+    }
+  ],
+  "flags": [
+    {
+      "severity": "HIGH",
+      "title": "Bank statement missing for Sep 2026",
+      "detail": "5 of 6 expected months complete (Jun 2026, Jul 2026, Aug 2026, Sep 2026, Oct 2026, Nov 2026 expected: the 6 full calendar months before the application date); missing: Sep 2026; 6 row(s) appear in two overlapping files (statement_jul-aug.csv) and were counted once",
+      "evidence": [],
+      "code": "missing_months",
+      "triage_effect": "NEEDS_DOCUMENTS"
+    },
+    {
+      "severity": "HIGH",
+      "title": "Funds received and sent back within days (PKR 1,500,000)",
+      "detail": "PKR 1,500,000 from Al-Noor Traders on 2026-10-14, PKR 1,490,000 sent back to AL-NOOR TRADERS on 2026-10-16. This inflates the statement's turnover without being revenue; excluded from inflow.",
+      "evidence": [
+        {
+          "doc": "statement_oct-nov.csv",
+          "page": null,
+          "row": 11,
+          "snippet": "14-Oct-2026,IBFT CR AL-NOOR TRADERS,\"15,00,000\",\"Rs. 34,13,000\""
+        },
+        {
+          "doc": "statement_oct-nov.csv",
+          "page": null,
+          "row": 14,
+          "snippet": "16-Oct-2026,IBFT DR AL-NOOR TRADERS,\"(14,90,000)\",\"Rs. 15,89,000\""
+        }
+      ],
+      "code": "round_trip",
+      "triage_effect": "ESCALATE"
+    },
+    {
+      "severity": "HIGH",
+      "title": "Declared revenue not supported by bank inflow",
+      "detail": "declared PKR 2,400,000/month vs average organic bank inflow PKR 912,200/month over 5 complete month(s) (Jun 2026, Jul 2026, Aug 2026, Oct 2026, Nov 2026): 62% below declared (PASS within 25%, FAIL beyond 50%). Bank inflow is a proxy for revenue: unbanked cash sales are not visible.",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 22,
+          "snippet": "\"avg_monthly_revenue_pkr\": 2400000,"
+        }
+      ],
+      "code": "revenue_mismatch",
+      "triage_effect": "ESCALATE"
+    },
+    {
+      "severity": "MEDIUM",
+      "title": "3 returned cheques in Jul 2026, Aug 2026, Nov 2026",
+      "detail": "cheque 400104 (Ghani Garments, PKR 64,500) returned 2026-07-30; cheque 400106 (Walk-In Counter, PKR 100,500) returned 2026-08-17; cheque 400112 (Rehman Fabrics, PKR 85,500) returned 2026-11-14. Total PKR 250,500. These are customer cheques deposited by the applicant that bounced; the original deposits are excluded from inflow.",
+      "evidence": [
+        {
+          "doc": "statement_jun-jul.csv",
+          "page": null,
+          "row": 38,
+          "snippet": "30-Jul-2026,RETURNED CHQ 400104 INSUFFICIENT FUNDS GHANI GARMENTS,\"(64,500)\",\"Rs. 8,19,500\""
+        },
+        {
+          "doc": "statement_jul-aug.csv",
+          "page": null,
+          "row": 24,
+          "snippet": "17-Aug-2026,RETURNED CHQ 400106 INSUFFICIENT FUNDS WALK-IN COUNTER,\"(1,00,500)\",\"Rs. 11,33,000\""
+        },
+        {
+          "doc": "statement_oct-nov.csv",
+          "page": null,
+          "row": 30,
+          "snippet": "14-Nov-2026,RETURNED CHQ 400112 INSUFFICIENT FUNDS REHMAN FABRICS,\"(85,500)\",\"Rs. 17,42,500\""
+        }
+      ],
+      "code": "returned_items",
+      "triage_effect": null
+    },
+    {
+      "severity": "MEDIUM",
+      "title": "Transfers from another account in the applicant's name",
+      "detail": "PKR 300,000 on 2026-08-05: 'IBFT FROM OWN A/C MEEZAN-0123'. Excluded from inflow. The application does not list this account.",
+      "evidence": [
+        {
+          "doc": "statement_jul-aug.csv",
+          "page": null,
+          "row": 15,
+          "snippet": "05-Aug-2026,IBFT FROM OWN A/C MEEZAN-0123,\"3,00,000\",\"Rs. 13,16,500\""
+        }
+      ],
+      "code": "own_account",
+      "triage_effect": null
+    },
+    {
+      "severity": "LOW",
+      "title": "Applicant name written differently across documents",
+      "detail": "CNIC on application 33100-6620417-5 matches CNIC card 33100-6620417-5; CNIC on registration certificate 33100-6620417-5 matches CNIC card 33100-6620417-5; application 'Usman Tariq' vs CNIC 'Muhammad Usman Tariq': SOFT_MATCH (partial match: missing token(s) MUHAMMAD); registration proprietor 'Muhammad Usman Tariq' vs CNIC 'Muhammad Usman Tariq': PASS (identical after normalisation); bank statement title (statement_jul-aug.csv) 'M. USMAN' vs CNIC: SOFT_MATCH (partial match: initial(s) M; missing token(s) TARIQ); bank statement title (statement_jun-jul.csv) 'M. USMAN' vs CNIC: SOFT_MATCH (partial match: initial(s) M; missing token(s) TARIQ); bank statement title (statement_oct-nov.csv) 'M. USMAN' vs CNIC: SOFT_MATCH (partial match: initial(s) M; missing token(s) TARIQ); date of birth on application 1988-09-21 matches CNIC 1988-09-21",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 4,
+          "snippet": "\"cnic\": \"33100-6620417-5\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "CNIC 33100-6620417-5"
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "33100-6620417-5"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 3,
+          "snippet": "\"full_name\": \"Usman Tariq\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Proprietor Muhammad Usman Tariq"
+        },
+        {
+          "doc": "statement_jul-aug.csv",
+          "page": null,
+          "row": null,
+          "snippet": "Title: M. USMAN"
+        },
+        {
+          "doc": "statement_jun-jul.csv",
+          "page": null,
+          "row": null,
+          "snippet": "Title: M. USMAN"
+        },
+        {
+          "doc": "statement_oct-nov.csv",
+          "page": null,
+          "row": null,
+          "snippet": "Title: M. USMAN"
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Name: Muhammad Usman Tariq"
+        },
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 5,
+          "snippet": "\"dob\": \"1988-09-21\","
+        },
+        {
+          "doc": "cnic_front.jpg",
+          "page": 1,
+          "row": null,
+          "snippet": "Date of Birth 21.09.1988"
+        }
+      ],
+      "code": "name_variant",
+      "triage_effect": null
+    },
+    {
+      "severity": "LOW",
+      "title": "Business address written differently across documents",
+      "detail": "declared 'Shop 7, Kapra Market, Faisalabad' vs registration certificate 'Shop 7, Kapra Market, Faisalabad': PASS (identical after normalisation); utility bill premises 'Shop No. 7, Cloth Mkt, Faisalabad': SOFT_MATCH (same unit number(s) and city; differing words: cloth, kapra); invoice UTT-552 seller address 'Shop 7, Kapra Market, Faisalabad': PASS (identical after normalisation)",
+      "evidence": [
+        {
+          "doc": "application.json",
+          "page": null,
+          "row": 12,
+          "snippet": "\"address\": \"Shop 7, Kapra Market, Faisalabad\","
+        },
+        {
+          "doc": "business_registration.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Address Shop 7, Kapra Market, Faisalabad"
+        },
+        {
+          "doc": "utility_bill.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Premises Shop No. 7, Cloth Mkt, Faisalabad"
+        },
+        {
+          "doc": "invoice_UTT-552.pdf",
+          "page": 1,
+          "row": null,
+          "snippet": "Seller Address Shop 7, Kapra Market, Faisalabad"
+        }
+      ],
+      "code": "address_variant",
+      "triage_effect": null
+    }
+  ],
+  "open_questions": [
+    "Please provide the statement for Sep 2026 (the application says the statements cover Jun 2026 to Nov 2026 (6 months)).",
+    "What were the PKR 1,500,000 from Al-Noor Traders (2026-10-14) and the payment back for? Please provide supporting documents.",
+    "Your declared monthly revenue is PKR 2,400,000, but the bank shows about PKR 912,200. Where is the rest received?",
+    "Were the returned cheques (400104 from Ghani Garments, 400106 from Walk-In Counter, 400112 from Rehman Fabrics) later recovered, and how?",
+    "Please disclose the other account(s) you transferred from and what they are used for.",
+    "Please confirm that all name variants on the application, bank account and bills refer to you (the CNIC holder).",
+    "Please confirm the utility bill and the declared address are the same premises."
+  ],
+  "requested_documents": [
+    "Bank statement for Sep 2026",
+    "Statements for the applicant's other bank account(s), same period"
+  ],
+  "triage": {
+    "outcome": "ESCALATE",
+    "reason": "This case has reached a triage outcome of escalate, primarily driven by high-severity escalation flags including funds received and sent back within days totaling PKR 1,500,000 and declared revenue not supported by bank inflow, alongside a high-severity missing document flag for the September 2026 bank statement. Financial analysis across 5 complete months shows an average monthly organic inflow of PKR 912,200, an average monthly net cash flow of PKR 311,500, an inflow volatility coefficient of variation of 0.094, a top customer concentration of 33.4 percent, and 3 returned cheques between July and November 2026. Secondary flags consist of transfers from another account in the applicant's name, as well as minor inconsistencies in the applicant name and business address written differently across documents, while requested documents include the bank statement for September 2026 and statements for the applicant's other bank accounts for the same period. This is a preparation outcome, not a credit decision.",
+    "rule": "ESCALATE if any flag requires escalation; else NEEDS_DOCUMENTS if any required document is missing/unreadable/expired; else READY_FOR_REVIEW",
+    "driving_flags": [
+      "Funds received and sent back within days (PKR 1,500,000)",
+      "Declared revenue not supported by bank inflow"
+    ],
+    "summary_source": "gemini"
+  },
+  "transactions": [
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-02",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 65000,
+      "balance": 375000,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 5
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-04",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 74000,
+      "balance": 449000,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 6
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-08",
+      "description": "CHQ DEP 400101 NOOR COLLECTION",
+      "debit": 0,
+      "credit": 124000,
+      "balance": 573000,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": "400101",
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 7
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-09",
+      "description": "IBFT CR GHANI GARMENTS",
+      "debit": 0,
+      "credit": 70500,
+      "balance": 643500,
+      "category": "organic",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 8
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-09",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 164000,
+      "credit": 0,
+      "balance": 479500,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 9
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-10",
+      "description": "CASH DEP BY AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 140500,
+      "balance": 620000,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 10
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-11",
+      "description": "IBFT CR NOOR COLLECTION",
+      "debit": 0,
+      "credit": 69500,
+      "balance": 689500,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 11
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-15",
+      "description": "IBFT CR GHANI GARMENTS",
+      "debit": 0,
+      "credit": 153000,
+      "balance": 842500,
+      "category": "organic",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 12
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-17",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 129500,
+      "balance": 972000,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 13
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-17",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 218000,
+      "credit": 0,
+      "balance": 754000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 14
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-18",
+      "description": "CHQ DEP 400102 REHMAN FABRICS",
+      "debit": 0,
+      "credit": 71000,
+      "balance": 825000,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": "400102",
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 15
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-19",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 139000,
+      "balance": 964000,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 16
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-23",
+      "description": "SHOP RENT",
+      "debit": 60000,
+      "credit": 0,
+      "balance": 904000,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 17
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-29",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 127000,
+      "credit": 0,
+      "balance": 777000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 18
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-06-30",
+      "description": "SALARIES",
+      "debit": 102000,
+      "credit": 0,
+      "balance": 675000,
+      "category": "debit",
+      "counterparty": "SALARIES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 19
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-02",
+      "description": "CHQ DEP 400105 NOOR COLLECTION",
+      "debit": 0,
+      "credit": 60000,
+      "balance": 735000,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": "400105",
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 20
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-04",
+      "description": "CASH DEP BY REHMAN FABRICS",
+      "debit": 0,
+      "credit": 109500,
+      "balance": 844500,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 21
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-06",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 67500,
+      "balance": 912000,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 22
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-07",
+      "description": "SHOP RENT",
+      "debit": 60000,
+      "credit": 0,
+      "balance": 852000,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 23
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-09",
+      "description": "SALARIES",
+      "debit": 104000,
+      "credit": 0,
+      "balance": 748000,
+      "category": "debit",
+      "counterparty": "SALARIES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 24
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-09",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 203000,
+      "credit": 0,
+      "balance": 545000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 25
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-09",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 205000,
+      "credit": 0,
+      "balance": 340000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 26
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-11",
+      "description": "CASH DEP BY REHMAN FABRICS",
+      "debit": 0,
+      "credit": 101000,
+      "balance": 441000,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 27
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-15",
+      "description": "IBFT CR GHANI GARMENTS",
+      "debit": 0,
+      "credit": 42500,
+      "balance": 483500,
+      "category": "organic",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 28
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-16",
+      "description": "IBFT CR GHANI GARMENTS",
+      "debit": 0,
+      "credit": 108500,
+      "balance": 592000,
+      "category": "organic",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 29
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-16",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 42000,
+      "balance": 634000,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 30
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-18",
+      "description": "IBFT CR REHMAN FABRICS",
+      "debit": 0,
+      "credit": 54000,
+      "balance": 688000,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 31
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-18",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 197000,
+      "credit": 0,
+      "balance": 491000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 32
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-24",
+      "description": "CHQ DEP 400103 AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 147500,
+      "balance": 638500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": "400103",
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 33
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-25",
+      "description": "CASH DEP BY NOOR COLLECTION",
+      "debit": 0,
+      "credit": 23000,
+      "balance": 661500,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 34
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-28",
+      "description": "CHQ DEP 400104 GHANI GARMENTS",
+      "debit": 0,
+      "credit": 64500,
+      "balance": 726000,
+      "category": "returned_cheque_deposit",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": "400104",
+      "note": "cheque 400104 returned unpaid on 2026-07-30",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 35
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-29",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 158500,
+      "balance": 884500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 36
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-30",
+      "description": "RETURNED CHQ CHARGES",
+      "debit": 500,
+      "credit": 0,
+      "balance": 884000,
+      "category": "debit",
+      "counterparty": "CHARGES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 37
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-07-30",
+      "description": "RETURNED CHQ 400104 INSUFFICIENT FUNDS GHANI GARMENTS",
+      "debit": 64500,
+      "credit": 0,
+      "balance": 819500,
+      "category": "returned_item",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": "400104",
+      "note": "",
+      "doc": "statement_jun-jul.csv",
+      "page": null,
+      "row": 38
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-01",
+      "description": "SALARIES",
+      "debit": 90000,
+      "credit": 0,
+      "balance": 729500,
+      "category": "debit",
+      "counterparty": "SALARIES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 11
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-03",
+      "description": "CASH DEP BY NOOR COLLECTION",
+      "debit": 0,
+      "credit": 139000,
+      "balance": 868500,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 12
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-03",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 73000,
+      "balance": 941500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 13
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-04",
+      "description": "CASH DEP BY AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 75000,
+      "balance": 1016500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 14
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-05",
+      "description": "IBFT FROM OWN A/C MEEZAN-0123",
+      "debit": 0,
+      "credit": 300000,
+      "balance": 1316500,
+      "category": "own_account_transfer",
+      "counterparty": "OWN A/C MEEZAN-0123",
+      "cheque_no": null,
+      "note": "transfer from the applicant's own account; not revenue",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 15
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-06",
+      "description": "IBFT CR REHMAN FABRICS",
+      "debit": 0,
+      "credit": 115500,
+      "balance": 1432000,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 16
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-06",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 138000,
+      "credit": 0,
+      "balance": 1294000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 17
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-12",
+      "description": "IBFT CR NOOR COLLECTION",
+      "debit": 0,
+      "credit": 69000,
+      "balance": 1363000,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 18
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-13",
+      "description": "IBFT CR GHANI GARMENTS",
+      "debit": 0,
+      "credit": 71500,
+      "balance": 1434500,
+      "category": "organic",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 19
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-13",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 145000,
+      "credit": 0,
+      "balance": 1289500,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 20
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-13",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 156000,
+      "credit": 0,
+      "balance": 1133500,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 21
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-15",
+      "description": "CHQ DEP 400106 WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 100500,
+      "balance": 1234000,
+      "category": "returned_cheque_deposit",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": "400106",
+      "note": "cheque 400106 returned unpaid on 2026-08-17",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 22
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-17",
+      "description": "RETURNED CHQ CHARGES",
+      "debit": 500,
+      "credit": 0,
+      "balance": 1233500,
+      "category": "debit",
+      "counterparty": "CHARGES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 23
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-17",
+      "description": "RETURNED CHQ 400106 INSUFFICIENT FUNDS WALK-IN COUNTER",
+      "debit": 100500,
+      "credit": 0,
+      "balance": 1133000,
+      "category": "returned_item",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": "400106",
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 24
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-19",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 157500,
+      "balance": 1290500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 25
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-25",
+      "description": "CASH DEP BY REHMAN FABRICS",
+      "debit": 0,
+      "credit": 84000,
+      "balance": 1374500,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 26
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-27",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 133000,
+      "balance": 1507500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 27
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-28",
+      "description": "SHOP RENT",
+      "debit": 60000,
+      "credit": 0,
+      "balance": 1447500,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 28
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-08-31",
+      "description": "IBFT CR NOOR COLLECTION",
+      "debit": 0,
+      "credit": 50500,
+      "balance": 1498000,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_jul-aug.csv",
+      "page": null,
+      "row": 29
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-03",
+      "description": "SALARIES",
+      "debit": 92000,
+      "credit": 0,
+      "balance": 1406000,
+      "category": "debit",
+      "counterparty": "SALARIES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 5
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-06",
+      "description": "CHQ DEP 400107 GHANI GARMENTS",
+      "debit": 0,
+      "credit": 123500,
+      "balance": 1529500,
+      "category": "organic",
+      "counterparty": "GHANI GARMENTS",
+      "cheque_no": "400107",
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 6
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-08",
+      "description": "IBFT CR NOOR COLLECTION",
+      "debit": 0,
+      "credit": 135000,
+      "balance": 1664500,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 7
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-08",
+      "description": "CASH DEP BY REHMAN FABRICS",
+      "debit": 0,
+      "credit": 80500,
+      "balance": 1745000,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 8
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-12",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 80500,
+      "balance": 1825500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 9
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-13",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 87500,
+      "balance": 1913000,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 10
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-14",
+      "description": "IBFT CR AL-NOOR TRADERS",
+      "debit": 0,
+      "credit": 1500000,
+      "balance": 3413000,
+      "category": "round_trip",
+      "counterparty": "AL-NOOR TRADERS",
+      "cheque_no": null,
+      "note": "PKR 1,490,000 sent back to AL-NOOR TRADERS on 2026-10-16",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 11
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-15",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 166000,
+      "credit": 0,
+      "balance": 3247000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 12
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-16",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 168000,
+      "credit": 0,
+      "balance": 3079000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 13
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-16",
+      "description": "IBFT DR AL-NOOR TRADERS",
+      "debit": 1490000,
+      "credit": 0,
+      "balance": 1589000,
+      "category": "round_trip_out",
+      "counterparty": "AL-NOOR TRADERS",
+      "cheque_no": null,
+      "note": "returns PKR 1,500,000 received on 2026-10-14",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 14
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-20",
+      "description": "CHQ DEP 400109 REHMAN FABRICS",
+      "debit": 0,
+      "credit": 75000,
+      "balance": 1664000,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": "400109",
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 15
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-21",
+      "description": "SHOP RENT",
+      "debit": 60000,
+      "credit": 0,
+      "balance": 1604000,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 16
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-22",
+      "description": "CHQ DEP 400110 NOOR COLLECTION",
+      "debit": 0,
+      "credit": 62500,
+      "balance": 1666500,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": "400110",
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 17
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-22",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 154000,
+      "credit": 0,
+      "balance": 1512500,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 18
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-26",
+      "description": "CASH DEP BY REHMAN FABRICS",
+      "debit": 0,
+      "credit": 135500,
+      "balance": 1648000,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 19
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-10-26",
+      "description": "CHQ DEP 400108 AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 74500,
+      "balance": 1722500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": "400108",
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 20
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-02",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 112500,
+      "balance": 1835000,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 21
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-02",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 162000,
+      "credit": 0,
+      "balance": 1673000,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 22
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-09",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 80000,
+      "balance": 1753000,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 23
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-09",
+      "description": "SHOP RENT",
+      "debit": 60000,
+      "credit": 0,
+      "balance": 1693000,
+      "category": "debit",
+      "counterparty": "SHOP RENT",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 24
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-10",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 86500,
+      "balance": 1779500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 25
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-11",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 137000,
+      "credit": 0,
+      "balance": 1642500,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 26
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-12",
+      "description": "CHQ DEP 400112 REHMAN FABRICS",
+      "debit": 0,
+      "credit": 85500,
+      "balance": 1728000,
+      "category": "returned_cheque_deposit",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": "400112",
+      "note": "cheque 400112 returned unpaid on 2026-11-14",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 27
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-13",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 100500,
+      "balance": 1828500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 28
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-14",
+      "description": "RETURNED CHQ CHARGES",
+      "debit": 500,
+      "credit": 0,
+      "balance": 1828000,
+      "category": "debit",
+      "counterparty": "CHARGES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 29
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-14",
+      "description": "RETURNED CHQ 400112 INSUFFICIENT FUNDS REHMAN FABRICS",
+      "debit": 85500,
+      "credit": 0,
+      "balance": 1742500,
+      "category": "returned_item",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": "400112",
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 30
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-14",
+      "description": "SUPPLIER PAYMENT GUL AHMED MILLS",
+      "debit": 193000,
+      "credit": 0,
+      "balance": 1549500,
+      "category": "debit",
+      "counterparty": "GUL AHMED MILLS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 31
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-17",
+      "description": "CHQ DEP 400111 AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 56000,
+      "balance": 1605500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": "400111",
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 32
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-19",
+      "description": "IBFT CR WALK-IN COUNTER",
+      "debit": 0,
+      "credit": 37000,
+      "balance": 1642500,
+      "category": "organic",
+      "counterparty": "WALK-IN COUNTER",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 33
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-19",
+      "description": "SALARIES",
+      "debit": 91000,
+      "credit": 0,
+      "balance": 1551500,
+      "category": "debit",
+      "counterparty": "SALARIES",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 34
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-20",
+      "description": "IBFT CR REHMAN FABRICS",
+      "debit": 0,
+      "credit": 153000,
+      "balance": 1704500,
+      "category": "organic",
+      "counterparty": "REHMAN FABRICS",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 35
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-27",
+      "description": "IBFT CR NOOR COLLECTION",
+      "debit": 0,
+      "credit": 76000,
+      "balance": 1780500,
+      "category": "organic",
+      "counterparty": "NOOR COLLECTION",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 36
+    },
+    {
+      "account": "1101-2290044-02",
+      "date": "2026-11-28",
+      "description": "IBFT CR AL-MADINA CLOTH HOUSE",
+      "debit": 0,
+      "credit": 87000,
+      "balance": 1867500,
+      "category": "organic",
+      "counterparty": "AL-MADINA CLOTH HOUSE",
+      "cheque_no": null,
+      "note": "",
+      "doc": "statement_oct-nov.csv",
+      "page": null,
+      "row": 37
+    }
+  ],
+  "run": {
+    "latency_ms": 1737,
+    "cost_usd": 0.000209,
+    "models": [
+      "tesseract (local OCR)",
+      "rules",
+      "gemini (gemini-2.5-flash)"
+    ],
+    "external_calls": 1
+  }
+}
