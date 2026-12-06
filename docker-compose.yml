@@ -1,0 +1,36 @@
+# One command:  docker compose up --build
+#   api   -> http://localhost:8000  (POST /cases, GET /cases/{id}, docs at /docs)
+#   batch -> processes case-packs/pack-*, writes outputs/, prints the eval + robustness suite, then exits
+services:
+  api:
+    build: .
+    image: trazmo-case-analyst
+    ports:
+      - "8000:8000"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+    volumes:
+      - ./case-packs:/app/case-packs:ro
+      - case-data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  batch:
+    image: trazmo-case-analyst
+    depends_on:
+      - api
+    command: sh -c "python -m eval.run_packs --out outputs && python -m eval.score --from-outputs && python -m eval.robustness"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+    volumes:
+      - ./case-packs:/app/case-packs:ro
+      - ./outputs:/app/outputs
+    restart: "no"
+
+volumes:
+  case-data:
